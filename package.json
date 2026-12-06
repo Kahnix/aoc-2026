@@ -1,0 +1,13 @@
+{
+  "name": "aoc-2026",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "day": "node scripts/aoc.ts run",
+    "new": "node scripts/aoc.ts new"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0"
+  }
+}
